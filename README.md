@@ -38,6 +38,7 @@ lib/
 │   ├── sound_quiz_screen.dart
 │   └── video_screen.dart
 └── main.dart
+```
 
 ## Paquetes / plugins utilizados
 
